@@ -29,4 +29,4 @@ export OPENAI_API_KEY=...
 jupyter lab recursive-self-improvement.ipynb
 ```
 
-In JupyterLab, choose Run → Run All Cells. A run takes about 25 minutes.
+In JupyterLab, choose Run → Run All Cells. A run takes about 30 minutes.
