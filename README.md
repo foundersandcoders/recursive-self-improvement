@@ -8,7 +8,7 @@ Work in pairs. This should take you about an hour.
 
 ## What you need
 
-An OpenAI API key with credit and access to the models `gpt-6-luna` and `gpt-6.2-sol`. Your key is on the [keys page](https://learn.foundersandcoders.com/machines/keys).
+An OpenAI API key, which you can find [here](https://learn.foundersandcoders.com/machines/keys).
 
 A run costs about $0.15 and stops itself once it has spent $1.
 
